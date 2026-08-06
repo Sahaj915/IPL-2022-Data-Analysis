@@ -66,7 +66,7 @@ The project demonstrates how data analytics can be used to explore real-world sp
 ---
 
 ## 👨‍💻 Author
-**Your Name**  
+**Sahaj**  
 B.Tech Student | Data Analytics Enthusiast  
 📌 Skills: Python, Data Analysis, EDA, Pandas
 
